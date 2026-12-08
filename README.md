@@ -4,7 +4,8 @@ A responsive, multi-page bakery website for Avantika Bakers in Ashiyana, Lucknow
 
 ## Live Demo
 
-[Add GitHub Pages URL here]
+https://akshraa-gif.github.io/FINAL_PROJECT_-AKSHRA_-DATTA-/
+
 
 ## Features
 
