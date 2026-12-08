@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu &amp; Prices | Avantika Bakers</title>
+    <link rel="icon" type="image/png" href="./images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <a href="./index.html" aria-label="Avantika Bakers home"><img src="./images/logo.png" alt="Avantika Bakers Logo" class="brand-logo"><span>Avantika Bakers</span></a>
+            <nav aria-label="Main navigation">
+                <a href="./index.html">Home</a>
+                <a href="./about.html">Our Story</a>
+                <a href="./menu.html" aria-current="page">Menu</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero-menu" aria-labelledby="menu-title">
+            <span>Prepared with care in Ashiyana</span>
+            <h1 id="menu-title">Fresh favorites for sharing and celebrating.</h1>
+            <p>Baked fresh each day for birthdays, chai breaks and trusted family visits.</p>
+            <div aria-label="Filter menu categories">
+                <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter-btn" type="button" data-filter="cakes" aria-pressed="false">Cakes</button>
+                <button class="filter-btn" type="button" data-filter="pastries" aria-pressed="false">Pastries</button>
+                <button class="filter-btn" type="button" data-filter="pizza" aria-pressed="false">Pizza</button>
+                <button class="filter-btn" type="button" data-filter="snacks" aria-pressed="false">Snacks</button>
+                <button class="filter-btn" type="button" data-filter="combo" aria-pressed="false">Combo</button>
+                <button class="filter-btn" type="button" data-filter="beverages" aria-pressed="false">Beverages</button>
+            </div>
+        </section>
+        <div id="menu-list">
+            <section id="cakes" data-category="cakes" aria-labelledby="cakes-title">
+                <span>For the candles and wishes</span>
+                <h2 id="cakes-title">Cakes</h2>
+                <img src="./images/cakes.jpg" alt="A display of celebration cakes in several flavors">
+                <p>Half kg / 1 kg prices</p>
+                <table>
+                    <thead><tr><th scope="col">Flavor</th><th scope="col">Half kg (₹)</th><th scope="col">1 kg (₹)</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Pineapple</th><td>300</td><td>550</td></tr>
+                        <tr><th scope="row">Blackforest <span class="item-badge">Bestseller</span></th><td>300</td><td>550</td></tr>
+                        <tr><th scope="row">Butterscotch</th><td>300</td><td>550</td></tr>
+                        <tr><th scope="row">Blueberry</th><td>300</td><td>550</td></tr>
+                        <tr><th scope="row">Cappuccino</th><td>320</td><td>600</td></tr>
+                        <tr><th scope="row">Choco Chips</th><td>350</td><td>700</td></tr>
+                        <tr><th scope="row">Special Crunch</th><td>320</td><td>600</td></tr>
+                        <tr><th scope="row">Special Truffle <span class="item-badge">Customer Favorite</span></th><td>300</td><td>600</td></tr>
+                        <tr><th scope="row">Fresh Fruit</th><td>320</td><td>600</td></tr>
+                        <tr><th scope="row">Redvelvet</th><td>300</td><td>600</td></tr>
+                        <tr><th scope="row">White Forest</th><td>300</td><td>600</td></tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="pastries" data-category="pastries" aria-labelledby="pastries-title">
+                <span>A little something sweet</span>
+                <h2 id="pastries-title">Pastries</h2>
+                <img src="./images/pastries.jpg" alt="Fresh pastries ready to serve with tea or coffee">
+                <table>
+                    <thead><tr><th scope="col">Item</th><th scope="col">Price (₹)</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Pineapple</th><td>30</td></tr>
+                        <tr><th scope="row">Blackforest</th><td>35</td></tr>
+                        <tr><th scope="row">Butterscotch</th><td>30</td></tr>
+                        <tr><th scope="row">Blueberry</th><td>30</td></tr>
+                        <tr><th scope="row">Cappuccino</th><td>35</td></tr>
+                        <tr><th scope="row">Choco Chips</th><td>40</td></tr>
+                        <tr><th scope="row">Special Crunch</th><td>35</td></tr>
+                        <tr><th scope="row">Special Truffle</th><td>45</td></tr>
+                        <tr><th scope="row">Fresh Fruit</th><td>35</td></tr>
+                        <tr><th scope="row">White Forest</th><td>35</td></tr>
+                        <tr><th scope="row">Casata</th><td>30</td></tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="pizza" data-category="pizza" aria-labelledby="pizza-title">
+                <span>For the savory fans</span>
+                <h2 id="pizza-title">Pizza</h2>
+                <img src="./images/pizza.jpg" alt="Cheese and vegetable pizza baked until golden">
+                <table>
+                    <thead><tr><th scope="col">Item</th><th scope="col">Price (₹)</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Cheese Onion</th><td>49</td></tr>
+                        <tr><th scope="row">Cheese Tomato</th><td>49</td></tr>
+                        <tr><th scope="row">Cheese Corn</th><td>49</td></tr>
+                        <tr><th scope="row">Cheese Capsicum</th><td>49</td></tr>
+                        <tr><th scope="row">Paneer &amp; Onion</th><td>129</td></tr>
+                        <tr><th scope="row">Onion &amp; Capsicum</th><td>129</td></tr>
+                        <tr><th scope="row">Country Special</th><td>149</td></tr>
+                        <tr><th scope="row">Peppy Paneer <span class="item-badge">Bestseller</span></th><td>149</td></tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="snacks" data-category="snacks" aria-labelledby="snacks-title">
+                <span>Good things to share</span>
+                <h2 id="snacks-title">Snacks</h2>
+                <img src="./images/snacks.jpg" alt="Savory bakery snacks and party bites">
+                <table>
+                    <thead><tr><th scope="col">Item</th><th scope="col">Price (₹)</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Veg Patties</th><td>10 / 15</td></tr>
+                        <tr><th scope="row">Paneer Patties</th><td>15 / 20</td></tr>
+                        <tr><th scope="row">Veg Sandwich</th><td>20</td></tr>
+                        <tr><th scope="row">Cheese Sandwich</th><td>40</td></tr>
+                        <tr><th scope="row">Paneer Sandwich</th><td>30</td></tr>
+                        <tr><th scope="row">Hot Dog</th><td>30</td></tr>
+                        <tr><th scope="row">Cheese Hot Dog</th><td>40</td></tr>
+                        <tr><th scope="row">Burger</th><td>25</td></tr>
+                        <tr><th scope="row">Cheese Burger</th><td>35</td></tr>
+                        <tr><th scope="row">Cheese Garlic Bread</th><td>49</td></tr>
+                        <tr><th scope="row">Paneer Roll</th><td>30</td></tr>
+                        <tr><th scope="row">White Sauce Pasta</th><td>69</td></tr>
+                        <tr><th scope="row">Maggi</th><td>25</td></tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="combo" data-category="combo" aria-labelledby="combo-title">
+                <span>A little of everything</span>
+                <h2 id="combo-title">Combo</h2>
+                <img src="./images/combo.jpg" alt="A savory snack combo prepared for sharing">
+                <table>
+                    <thead><tr><th scope="col">Combo</th><th scope="col">Price (₹)</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Burger + Pastry + Can</th><td>69</td></tr>
+                        <tr><th scope="row">Hot Dog + Pastry + Can</th><td>75</td></tr>
+                        <tr><th scope="row">1 Pizza + GB + Can</th><td>99 / 169</td></tr>
+                        <tr><th scope="row">1 Pizza + Muffins + Can</th><td>109</td></tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="beverages" data-category="beverages" aria-labelledby="beverages-title">
+                <span>Something refreshing</span>
+                <h2 id="beverages-title">Beverages</h2>
+                <img src="./images/beverages.jpg" alt="Coffee and chilled drinks served alongside bakery treats">
+                <table>
+                    <thead><tr><th scope="col">Drink</th><th scope="col">Price (₹)</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Hot Coffee</th><td>25</td></tr>
+                        <tr><th scope="row">Cold Coffee</th><td>60</td></tr>
+                        <tr><th scope="row">Cold Coffee with Ice Cream <span class="item-badge">Customer Favorite</span></th><td>70</td></tr>
+                        <tr><th scope="row">Chocolate Shake</th><td>60</td></tr>
+                        <tr><th scope="row">Crunchy Shake</th><td>50</td></tr>
+                        <tr><th scope="row">Soft Drink</th><td>As per MRP</td></tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-shell">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <a href="./index.html" class="footer-brand"><img src="./images/logo.png" alt="Avantika Bakers Logo" class="brand-logo"><span>Avantika Bakers</span></a>
+                    <p>Est. 2016</p>
+                    <p>K-306C, Sector K, Ashiyana, Quila Road, Aashiyana, Lucknow-226012, Uttar Pradesh</p>
+                    <p>Mon–Sat: 9:00 AM – 12:00 AM</p>
+                    <p>Sunday: 12:00 PM – 10:00 PM</p>
+                </div>
+                <div class="footer-column">
+                    <h2>Quick Links</h2>
+                    <nav class="footer-nav" aria-label="Footer navigation">
+                        <a href="./index.html">Home</a>
+                        <a href="./about.html">Our Story</a>
+                        <a href="./menu.html">Menu</a>
+                        <a href="./contact.html">Contact</a>
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <h2>Connect With Us</h2>
+                    <p>Phone: <a href="tel:07947150674">07947150674</a></p>
+                    <p>Email: <a href="mailto:avantikabakers25@gmail.com">avantikabakers25@gmail.com</a></p>
+                    <a href="https://www.google.com/maps/place/Avantika+Bakers/@26.7873388,80.9129359,17z/data=!3m1!4b1!4m6!3m5!1s0x399bfc09d60e944b:0x11a547ffcebff873!8m2!3d26.7873388!4d80.9129359!16s%2Fg%2F11f3jn75cx?entry=ttu&amp;g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
+                    <a href="https://www.justdial.com/Lucknow/Avantika-Bakers-Aashiyana/0522PX522-X522-180226041528-I4H4_BZDET" target="_blank" rel="noopener noreferrer">Justdial</a>
+                    <a href="https://www.facebook.com/avantikabakers/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Note: This website is an independent student project developed as an academic assignment for IIM Bangalore's BBA (WebDev course). It is not the official website of Avantika Bakers and is not endorsed by the business. It is used with the owner's permission strictly for this academic purpose, not for commercial use, advertising or actual customer transactions, and it will be taken down after grading.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>

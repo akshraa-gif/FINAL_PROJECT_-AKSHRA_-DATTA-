@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Sample Booking | Avantika Bakers</title>
+    <link rel="icon" type="image/png" href="./images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <a href="./index.html" aria-label="Avantika Bakers home"><img src="./images/logo.png" alt="Avantika Bakers Logo" class="brand-logo"><span>Avantika Bakers</span></a>
+            <nav aria-label="Main navigation">
+                <a href="./index.html">Home</a>
+                <a href="./about.html">Our Story</a>
+                <a href="./menu.html">Menu</a>
+                <a href="./contact.html" aria-current="page">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero-contact" aria-labelledby="contact-title">
+            <span>We would love to hear from you</span>
+            <h1 id="contact-title">Let’s plan something lovely.</h1>
+            <p>Get in touch about a cake, a family gathering, or a special occasion.</p>
+        </section>
+        <section aria-labelledby="visit-title">
+            <div>
+                <h2 id="visit-title">Find Avantika Bakers</h2>
+                <p>K-306C, Sector K, Ashiyana, Quila Road, Aashiyana, Lucknow-226012, Uttar Pradesh</p>
+                <p>Phone: <a href="tel:07947150674">07947150674</a></p>
+                <p>Email: <a href="mailto:avantikabakers25@gmail.com">avantikabakers25@gmail.com</a></p>
+                <p>Hours</p>
+                <p>Mon–Sat: 9:00 AM – 12:00 AM</p>
+                <p>Sunday: 12:00 PM – 10:00 PM</p>
+                <a href="https://www.google.com/maps/place/Avantika+Bakers/@26.7873388,80.9129359,17z/data=!3m1!4b1!4m6!3m5!1s0x399bfc09d60e944b:0x11a547ffcebff873!8m2!3d26.7873388!4d80.9129359!16s%2Fg%2F11f3jn75cx?entry=ttu&amp;g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps directions</a>
+                <a href="https://www.facebook.com/avantikabakers/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.justdial.com/Lucknow/Avantika-Bakers-Aashiyana/0522PX522-X522-180226041528-I4H4_BZDET" target="_blank" rel="noopener noreferrer">Justdial</a>
+            </div>
+            <div>
+                <img src="./images/hero-bakery.jpg" alt="The welcoming bakery counter at Avantika Bakers in Ashiyana, Lucknow">
+            </div>
+        </section>
+        <section aria-labelledby="reviews-title" class="reviews-section">
+            <span>Kind words, shared locally</span>
+            <h2 id="reviews-title">What Our Customers Say</h2>
+            <p>Illustrative review samples for this student project; not actual customer quotes.</p>
+            <div class="review-grid">
+                <article>
+                    <span class="review-stars" aria-label="Five stars">★★★★★</span>
+                    <h3>A birthday cake to remember</h3>
+                    <p>Our cake was fresh, beautifully finished and enjoyed by the whole family. The team was polite and helpful.</p>
+                    <span class="review-source">Google Maps Review · Illustrative sample</span>
+                </article>
+                <article>
+                    <span class="review-stars" aria-label="Five stars">★★★★★</span>
+                    <h3>Good snacks at a kind price</h3>
+                    <p>The patties and sandwiches were tasty and budget-friendly. A lovely stop for a quick Ashiyana snack.</p>
+                    <span class="review-source">Justdial Review · Illustrative sample</span>
+                </article>
+                <article>
+                    <span class="review-stars" aria-label="Five stars">★★★★★</span>
+                    <h3>A handy late-night bakery</h3>
+                    <p>On a Saturday night, it is reassuring to find a bakery open until its 12:00 AM closing time. The staff were courteous when we picked up treats for a gathering.</p>
+                    <span class="review-source">Google Maps Review · Illustrative sample</span>
+                </article>
+            </div>
+        </section>
+        <section aria-labelledby="inquiry-form-title">
+            <span>Inquiry / sample booking</span>
+            <h2 id="inquiry-form-title">Tell us about your occasion</h2>
+            <p>Share a few details and check that your inquiry information is complete.</p>
+            <form action="mailto:avantikabakers25@gmail.com" method="post" enctype="text/plain">
+                <label for="customer-name">Your name</label>
+                <input id="customer-name" name="name" type="text" autocomplete="name" required>
+                <label for="customer-email">Email address</label>
+                <input id="customer-email" name="email" type="email" autocomplete="email">
+                <label for="customer-phone">Phone number</label>
+                <input id="customer-phone" name="phone" type="text" inputmode="tel" autocomplete="tel">
+                <label for="occasion-cake">What would you like to ask about? Cake</label>
+                <input id="occasion-cake" name="interest" type="checkbox" value="Cake">
+                <label for="occasion-gathering">Gathering or function</label>
+                <input id="occasion-gathering" name="interest" type="checkbox" value="Gathering">
+                <label for="occasion-menu">Menu question</label>
+                <input id="occasion-menu" name="interest" type="checkbox" value="Menu">
+                <label for="reply-phone">Preferred reply method: Phone</label>
+                <input id="reply-phone" name="reply-method" type="radio" value="Phone" checked>
+                <label for="reply-email">Email</label>
+                <input id="reply-email" name="reply-method" type="radio" value="Email">
+                <label for="occasion-date">Event date (optional)</label>
+                <input id="occasion-date" name="event-date" type="text" placeholder="For example, 15 June">
+                <label for="occasion-details">A short note about your inquiry</label>
+                <input id="occasion-details" name="details" type="text" placeholder="For example, a birthday cake for a family party">
+                <label for="booking-quantity">Quantity for your order or gathering</label>
+                <input id="booking-quantity" name="quantity" type="number" min="1" required>
+                <button type="button" data-form-check>Check Inquiry Details</button>
+            </form>
+            <p id="form-message" aria-live="polite"></p>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-shell">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <a href="./index.html" class="footer-brand"><img src="./images/logo.png" alt="Avantika Bakers Logo" class="brand-logo"><span>Avantika Bakers</span></a>
+                    <p>Est. 2016</p>
+                    <p>K-306C, Sector K, Ashiyana, Quila Road, Aashiyana, Lucknow-226012, Uttar Pradesh</p>
+                    <p>Mon–Sat: 9:00 AM – 12:00 AM</p>
+                    <p>Sunday: 12:00 PM – 10:00 PM</p>
+                </div>
+                <div class="footer-column">
+                    <h2>Quick Links</h2>
+                    <nav class="footer-nav" aria-label="Footer navigation">
+                        <a href="./index.html">Home</a>
+                        <a href="./about.html">Our Story</a>
+                        <a href="./menu.html">Menu</a>
+                        <a href="./contact.html">Contact</a>
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <h2>Connect With Us</h2>
+                    <p>Phone: <a href="tel:07947150674">07947150674</a></p>
+                    <p>Email: <a href="mailto:avantikabakers25@gmail.com">avantikabakers25@gmail.com</a></p>
+                    <a href="https://www.google.com/maps/place/Avantika+Bakers/@26.7873388,80.9129359,17z/data=!3m1!4b1!4m6!3m5!1s0x399bfc09d60e944b:0x11a547ffcebff873!8m2!3d26.7873388!4d80.9129359!16s%2Fg%2F11f3jn75cx?entry=ttu&amp;g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
+                    <a href="https://www.justdial.com/Lucknow/Avantika-Bakers-Aashiyana/0522PX522-X522-180226041528-I4H4_BZDET" target="_blank" rel="noopener noreferrer">Justdial</a>
+                    <a href="https://www.facebook.com/avantikabakers/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Note: This website is an independent student project developed as an academic assignment for IIM Bangalore's BBA (WebDev course). It is not the official website of Avantika Bakers and is not endorsed by the business. It is used with the owner's permission strictly for this academic purpose, not for commercial use, advertising or actual customer transactions, and it will be taken down after grading.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
